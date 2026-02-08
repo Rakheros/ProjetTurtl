@@ -1,0 +1,21 @@
+tortues 2
+recule @1
+couleur #780296 @1
+tourne à droite
+repete 2*2+2 fois :
+    tourne à droite
+    avance
+    tourne à gauche
+    avance
+fin repete
+
+toto 6
+
+fonction toto :
+    si pas de mur devant :
+        avance $1 fois
+    fin si
+    tourne à droite
+fin fonction
+
+saute
